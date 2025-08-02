@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festive Glow - Holiday Lights Rental</title>
+    <!-- Tailwind CSS via CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://th.bing.com/th/id/R.87faf99f628d671f582f1c02fd60beb9?rik=LiamuELrINJQsw&pid=ImgRaw&r=0?text=Festive%20Lights%20Background');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Style for the file input */
+        .file-input-container {
+            position: relative;
+            cursor: pointer;
+        }
+        .file-input-container input[type="file"] {
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+        .ai-result-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-lg fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-red-600">Festive Glow</a>
+            <ul class="hidden md:flex space-x-6 text-gray-600 font-semibold">
+                <li><a href="#services" class="hover:text-red-600 transition-colors">Services</a></li>
+                <li><a href="#pricing" class="hover:text-red-600 transition-colors">Pricing</a></li>
+                <li><a href="#ai-demo" class="hover:text-red-600 transition-colors">AI Demo</a></li>
+                <li><a href="#contact" class="hover:text-red-600 transition-colors">Contact</a></li>
+            </ul>
+            <a href="#contact" class="bg-red-600 text-white px-4 py-2 rounded-full font-semibold hover:bg-red-700 transition-colors hidden md:block">Get a Quote</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white flex items-center justify-center min-h-screen pt-16">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight drop-shadow-lg">
+                Light Up Your Holidays, Hassle-Free.
+            </h1>
+            <p class="mt-4 text-xl md:text-2xl font-light max-w-3xl mx-auto drop-shadow-lg">
+                We handle the design, setup, and removal of your festive lights, so you can enjoy the season.
+            </p>
+            <a href="#contact" class="mt-8 inline-block bg-red-600 text-white text-xl font-bold px-8 py-4 rounded-full hover:bg-red-700 transition-transform transform hover:scale-105 shadow-xl">
+                Get a Free Quote
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-red-600">Our Services</h2>
+            <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                We take the stress out of holiday decorating with our all-inclusive rental service.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <!-- Service 1: Design -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-12 h-12 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 12h3v8h14v-8h3L12 2zm1 14h-2v-4h-2V7h6v5h-2v4z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">Professional Design</h3>
+                    <p class="mt-2 text-gray-600">Our experts create a unique, beautiful light display tailored to your home.</p>
+                </div>
+                <!-- Service 2: Setup -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-12 h-12 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h2v-6h-2v6zm0-8h2V7h-2v2z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">Expert Installation</h3>
+                    <p class="mt-2 text-gray-600">We handle the entire setup, ensuring safety and a perfect look.</p>
+                </div>
+                <!-- Service 3: Removal -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-12 h-12 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.24 14.24L12 12l4.24-4.24-1.42-1.42L10.58 10.58 8.16 8.16 6.74 9.58 11.24 14.08 9.58 15.74l1.42 1.42z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800">Post-Season Removal</h3>
+                    <p class="mt-2 text-gray-600">We'll take down and store the lights when the season is over.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing/Business Model Section -->
+    <section id="pricing" class="py-20 bg-red-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold">Our Simple Business Model</h2>
+            <p class="mt-4 text-lg max-w-2xl mx-auto font-light">
+                One simple rental fee covers everything you need for a stunning display.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12 max-w-4xl mx-auto">
+                <div class="bg-white text-gray-800 p-8 rounded-xl shadow-lg border border-gray-200">
+                    <h3 class="text-3xl font-bold">What's Included</h3>
+                    <ul class="mt-4 text-left space-y-2">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">&#10003;</span>
+                            <span>Custom-designed, high-quality lights.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">&#10003;</span>
+                            <span>Complete setup and professional installation.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">&#10003;</span>
+                            <span>Maintenance throughout the season.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">&#10003;</span>
+                            <span>Careful removal and off-season storage.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white text-gray-800 p-8 rounded-xl shadow-lg border border-gray-200">
+                    <h3 class="text-3xl font-bold">How It Works</h3>
+                    <p class="mt-4 text-left">
+                        We provide you with a detailed quote based on your home's size and desired design. A single, transparent rental fee is all you pay. Our team handles every step of the process, from beginning to end.
+                    </p>
+                    <a href="#contact" class="mt-6 inline-block bg-red-600 text-white font-semibold px-6 py-3 rounded-full hover:bg-red-700 transition-colors">
+                        Request Your Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Demo Section -->
+    <section id="ai-demo" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-red-600">See Your Home with Lights</h2>
+            <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                Upload a picture of your house and see an AI-generated preview of what it could look like.
+            </p>
+            <div class="mt-12 max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                <div class="flex flex-col md:flex-row md:space-x-8 items-center md:items-start">
+                    <div class="md:w-1/2 w-full mb-8 md:mb-0">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Upload Your Picture</h3>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 flex flex-col items-center justify-center file-input-container min-h-[200px]">
+                            <svg class="w-16 h-16 text-gray-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 7v4h-2V7h-4V5h4V1h2v4h4v2h-4zm-2 4a5 5 0 01-5 5H4a5 5 0 01-5-5V7a5 5 0 015-5h8V0h-8a7 7 0 00-7 7v4a7 7 0 007 7h8a7 7 0 007-7V9h-2v2zm-2 4h-8v-2h-2V7h12v6zm-2-6h-8v-2h8v2z"/></svg>
+                            <p class="text-gray-500 mb-2">Drag and drop a picture here, or</p>
+                            <span class="bg-red-600 text-white px-4 py-2 rounded-full font-semibold hover:bg-red-700 transition-colors">Browse Files</span>
+                            <input type="file" id="house-upload" accept="image/*">
+                        </div>
+                        <div id="upload-preview-container" class="mt-4 hidden">
+                            <h4 class="text-xl font-semibold text-gray-800 mb-2">Your Uploaded Image:</h4>
+                            <img id="upload-preview" src="#" alt="Uploaded house image preview" class="ai-result-image">
+                        </div>
+                        <button id="generate-btn" class="mt-6 w-full bg-red-600 text-white text-xl font-bold px-6 py-3 rounded-full hover:bg-red-700 transition-transform transform hover:scale-105 shadow-md hidden" disabled>
+                            Generate with AI
+                        </button>
+                    </div>
+
+                    <div class="md:w-1/2 w-full">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">AI Preview</h3>
+                        <div id="ai-result-container" class="min-h-[300px] bg-gray-100 rounded-lg flex items-center justify-center p-4">
+                            <p id="ai-placeholder" class="text-gray-500 text-center">
+                                Your AI-modified image will appear here.
+                            </p>
+                            <div id="ai-loading" class="hidden flex-col items-center">
+                                <svg class="animate-spin -ml-1 mr-3 h-8 w-8 text-red-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                                <span class="mt-2 text-gray-600">Generating your preview...</span>
+                            </div>
+                            <img id="ai-result" src="#" alt="AI-generated image with lights" class="ai-result-image hidden">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-4 text-center max-w-2xl">
+            <h2 class="text-4xl font-bold">Ready to Get Started?</h2>
+            <p class="mt-4 text-lg font-light">
+                Contact us today for a free, no-obligation quote and let's make your home shine this holiday season!
+            </p>
+            <form class="mt-8 space-y-4">
+                <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg bg-gray-800 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600">
+                <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg bg-gray-800 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600">
+                <textarea placeholder="Tell us about your project..." rows="4" class="w-full p-3 rounded-lg bg-gray-800 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600"></textarea>
+                <button type="submit" class="w-full bg-red-600 text-white text-xl font-bold px-6 py-3 rounded-full hover:bg-red-700 transition-colors transform hover:scale-105">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-6">
+        <div class="container mx-auto text-center px-4">
+            <p>&copy; Marwan Abdulmalek 2024 Festive Glow. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Get references to DOM elements
+        const uploadInput = document.getElementById('house-upload');
+        const uploadPreview = document.getElementById('upload-preview');
+        const uploadPreviewContainer = document.getElementById('upload-preview-container');
+        const generateBtn = document.getElementById('generate-btn');
+        const aiResult = document.getElementById('ai-result');
+        const aiResultContainer = document.getElementById('ai-result-container');
+        const aiPlaceholder = document.getElementById('ai-placeholder');
+        const aiLoading = document.getElementById('ai-loading');
+
+        // Handle file upload and display preview
+        uploadInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    uploadPreview.src = e.target.result;
+                    uploadPreviewContainer.classList.remove('hidden');
+                    generateBtn.classList.remove('hidden');
+                    generateBtn.disabled = false;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Handle the "Generate with AI" button click
+        generateBtn.addEventListener('click', async () => {
+            // Check if a file is uploaded
+            if (!uploadInput.files[0]) {
+                return;
+            }
+
+            // Show loading state and hide other elements
+            aiPlaceholder.classList.add('hidden');
+            aiResult.classList.add('hidden');
+            aiLoading.classList.remove('hidden');
+            generateBtn.disabled = true;
+
+            const file = uploadInput.files[0];
+            const reader = new FileReader();
+
+            reader.onload = async (e) => {
+                const base64ImageData = e.target.result.split(',')[1];
+                const prompt = "add multiple color holidays lights to the house"; // User's requested prompt
+                
+                // -----------------------------------------------------------
+                //  COMFYUI INTEGRATION
+                // -----------------------------------------------------------
+                // This section contains the logic to connect to your local ComfyUI server.
+                // You must ensure your ComfyUI server is running at the specified address.
+                const comfyuiApiUrl = 'http://127.0.0.1:8188/my-custom-endpoint'; // UPDATE THIS with your actual ComfyUI endpoint
+                const workflowName = 'flux_1_kontext_dev_basic.json'; // The name of your workflow
+
+                // NOTE: The structure of the 'body' payload below is an assumption.
+                // You will need to inspect your ComfyUI workflow to determine the
+                // exact JSON payload required for it to process the image and prompt.
+                // A common setup might pass the base64 image and prompt as inputs.
+                const payload = {
+                    workflow: workflowName,
+                    inputs: {
+                        image: base64ImageData, // This is the base64 of the uploaded image
+                        prompt: prompt,         // This is the user's prompt
+                        // Add any other required inputs for your workflow here
+                    },
+                };
+                
+                try {
+                    const response = await fetch(comfyuiApiUrl, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(payload),
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`Server responded with status: ${response.status}`);
+                    }
+
+                    const result = await response.json();
+                    
+                    // NOTE: The `result` structure is also an assumption. You need to
+                    // inspect the actual response from your ComfyUI API to find the
+                    // correct path to the generated image's base64 data.
+                    // Assuming the API returns the result image as a base64 string
+                    const generatedBase64Image = result.generated_image_data; // CHANGE THIS to the actual path
+                    const imageUrl = `data:image/png;base64,${generatedBase64Image}`;
+                    
+                    aiResult.src = imageUrl;
+                    aiResult.classList.remove('hidden');
+                    aiResultContainer.classList.remove('justify-center');
+                } catch (error) {
+                    console.error('Error calling local AI server:', error);
+                    aiPlaceholder.textContent = 'Error: Failed to generate image. Please ensure your ComfyUI server is running and the API endpoint is correct.';
+                    aiPlaceholder.classList.remove('hidden');
+                } finally {
+                    // Hide loading state and re-enable button
+                    aiLoading.classList.add('hidden');
+                    generateBtn.disabled = false;
+                }
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Simple scroll to functionality for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+    </script>
+
+</body>
+</html>
